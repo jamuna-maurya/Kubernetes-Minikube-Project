@@ -253,67 +253,86 @@ Kubernetes-Minikube-Project
 
 ## Docker Version
 
-![Docker Version](screenshots/01-docker-version.png)
+<img width="1818" height="86" alt="Screenshot 2026-07-27 200447" src="https://github.com/user-attachments/assets/5d4fe7ec-a8d2-41c0-a4a0-605262daa0b4" />
+
 
 ---
 
 ## kubectl Version
 
-![kubectl Version](screenshots/02-kubectl-version.png)
+<img width="1760" height="162" alt="Screenshot 2026-07-27 200506" src="https://github.com/user-attachments/assets/35dd78f3-fddd-4c38-9ccb-b96525fe31ae" />
+
 
 ---
 
 ## Minikube Version
 
-![Minikube Version](screenshots/03-minikube-version.png)
+<img width="1750" height="156" alt="Screenshot 2026-07-27 200518" src="https://github.com/user-attachments/assets/2c9985e4-8e2d-46cb-9630-975f5c5c5249" />
+
 
 ---
 
 ## Minikube Cluster Started
 
-![Minikube Start](screenshots/04-minikube-start.png)
+<img width="2308" height="850" alt="Screenshot 2026-07-27 200731" src="https://github.com/user-attachments/assets/5e872fc5-3feb-4a64-8f3b-5c45aa05bb63" />
+
 
 ---
 
 ## Cluster Information
 
-![Cluster Info](screenshots/05-cluster-info.png)
+<img width="2208" height="246" alt="Screenshot 2026-07-27 200832" src="https://github.com/user-attachments/assets/62846987-b2ca-452e-a592-aa0c1391d5f0" />
+
 
 ---
 
 ## Kubernetes Nodes
 
-![Nodes](screenshots/06-get-nodes.png)
+<img width="2100" height="176" alt="Screenshot 2026-07-27 200919" src="https://github.com/user-attachments/assets/c407be76-0994-4e7b-bd3a-06aafc4a9243" />
+
 
 ---
 
 ## Running Pods
 
-![pods](screenshots/07-get-pods.png)
+<img width="1672" height="158" alt="Screenshot 2026-07-27 201015" src="https://github.com/user-attachments/assets/dfc75e42-f6c7-4d39-9da1-a6944fdf259b" />
+
 
 ---
 
 ## Deployment Created
 
-![Deployment](screenshots/08-deployment.png)
+<img width="1796" height="166" alt="Screenshot 2026-07-27 201147" src="https://github.com/user-attachments/assets/dd536547-1992-4279-b701-8b36123a61db" />
+
 
 ---
 
 ## Service Created
 
-![Service](screenshots/09-service.png)
+<img width="2148" height="124" alt="Screenshot 2026-07-27 201232" src="https://github.com/user-attachments/assets/4924651a-8ff9-4fd5-bb27-edf3a90534b0" />
+
+<img width="2172" height="274" alt="Screenshot 2026-07-27 202153" src="https://github.com/user-attachments/assets/560ec325-2a69-472e-940a-f4a31ad00a18" />
 
 ---
 
 ## NGINX Application
 
-![NGINX](screenshots/10-nginx-homepage.png)
+<img width="2534" height="1122" alt="Screenshot 2026-07-27 202258" src="https://github.com/user-attachments/assets/866cbca1-5e8a-40cb-ad91-9b4e92a96a60" />
+
+
+---
+
+## Kubernetes namespace
+
+<img width="1982" height="240" alt="Screenshot 2026-07-27 201304" src="https://github.com/user-attachments/assets/12375303-fae1-461f-b719-bef810c1d178" />
+
 
 ---
 
 ## Minikube Dashboard
 
-![Dashboard](screenshots/11-dashboard.png)
+<img width="2862" height="498" alt="Screenshot 2026-07-27 201405" src="https://github.com/user-attachments/assets/04cec9d1-0731-44cb-b2e9-657f2ac2aae4" />
+
 
 ---
 
