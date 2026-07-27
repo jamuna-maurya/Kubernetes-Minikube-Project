@@ -1,0 +1,5 @@
+cat > .gitignore << EOF
+*.log
+*.tmp
+.DS_Store
+EOF
